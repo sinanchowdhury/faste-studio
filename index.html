@@ -1863,7 +1863,7 @@
             <div><h2 class="text-xl font-bold">Return Sale</h2><p id="return-sale-title" class="muted"></p></div>
             <button type="button" onclick="closeModal('sale-return-modal')" class="text-slate-500 text-xl">×</button>
         </div>
-        <form id="sale-return-form">
+        <form id="sale-return-form" onsubmit="return false;">
             <input id="return-sale-id" type="hidden">
             <p class="text-sm text-slate-600 mb-4">Choose exactly how many sets to return for each product.</p>
             <div id="sale-return-items" class="space-y-3"></div>
